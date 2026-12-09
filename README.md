@@ -51,7 +51,7 @@ Busco oportunidades em Infraestrutura, DevOps e Cloud Engineering.
 
 | AWS Certified Cloud Practitioner (CLF-C02) | AWS Certified AI Practitioner (AIF-C01) |
 | :---: | :---: |
-| <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner (CLF-C02)" width="110" height="110"> | <img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner (AIF-C01)" width="110" height="110"> |
+| <img src="./assets/certifications/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner (CLF-C02)" width="110" height="110"> | <img src="./assets/certifications/aws-ai-practitioner.png" alt="AWS Certified AI Practitioner (AIF-C01)" width="110" height="110"> |
 | [Verificar credencial](https://cp.certmetrics.com/amazon/en/public/verify/credential/351af2aa7a9247db8181f1972635ecc8) | [Verificar credencial](https://cp.certmetrics.com/amazon/en/public/verify/credential/0fee6ef091274d94a05513398540c1f7) |
 
 ## Formações complementares concluídas
@@ -121,7 +121,7 @@ I’m looking for opportunities in Infrastructure, DevOps, and Cloud Engineering
 
 | AWS Certified Cloud Practitioner (CLF-C02) | AWS Certified AI Practitioner (AIF-C01) |
 | :---: | :---: |
-| <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner (CLF-C02)" width="110" height="110"> | <img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner (AIF-C01)" width="110" height="110"> |
+| <img src="./assets/certifications/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner (CLF-C02)" width="110" height="110"> | <img src="./assets/certifications/aws-ai-practitioner.png" alt="AWS Certified AI Practitioner (AIF-C01)" width="110" height="110"> |
 | [Verify credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/351af2aa7a9247db8181f1972635ecc8) | [Verify credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/0fee6ef091274d94a05513398540c1f7) |
 
 ### Completed professional training
