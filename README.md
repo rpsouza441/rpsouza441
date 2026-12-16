@@ -8,20 +8,24 @@ Curitiba, Paraná, Brasil
 
 ## Experiência profissional
 
-Tenho mais de 14 anos de experiência em infraestrutura e operações de TI. Trabalho com ambientes Linux e Windows Server, serviços em AWS e Azure, redes, segurança, backup e recuperação. Uso Docker para modernizar aplicações legadas e Python, Bash, PowerShell e n8n para automatizar rotinas operacionais e integrar APIs.
+Tenho mais de 14 anos de experiência em tecnologia e infraestrutura de TI, atuando com ambientes Linux e Windows Server, redes, Microsoft 365, Microsoft Entra ID, workloads em AWS, observabilidade, backup e automação operacional com Docker, Bash, PowerShell, Python e n8n.
 
-- Automatizei a abertura de chamados no GLPI com n8n e Microsoft Graph, reduzindo o tempo para iniciar o atendimento de cerca de 24 horas para cerca de 30 minutos.
-- Conduzi a migração do monitoramento de Zabbix para Prometheus. Mantive a coleta nos ambientes locais, centralizei as métricas em AWS EC2 e encaminhei os alertas ao Microsoft Teams e por e-mail.
-- Ajustei o Dockerfile do GLPI para atender aos requisitos da nova versão e conduzir a atualização de forma controlada.
-- Trabalhei com a equipe responsável pelo firewall Palo Alto para conectar as redes de duas unidades por IPsec, cuidando da configuração no pfSense.
+- Evoluí a observabilidade multicliente de Zabbix para Prometheus, mantendo exporters on-premises, centralizando métricas em AWS EC2 e roteando alertas via Alertmanager para Microsoft Teams e e-mail com n8n.
+- Recuperei e containerizei uma aplicação Django, substituí o banco gerenciado Neon por PostgreSQL em Docker, participei da migração para AWS e implementei evoluções funcionais contratadas.
+- Automatizei a abertura de chamados no GLPI com n8n e Microsoft Graph, reduzindo o tempo até o início do atendimento de cerca de 24 horas para cerca de 30 minutos.
+- Migrei o OCS Inventory para nuvem e desenvolvi um script PowerShell para instalação e configuração automatizada de agentes com tags.
+- Preparei contas administrativas cloud-only, executei a sincronização delta final e desativei o agendador do Entra Connect para iniciar a transição de identidade para o Microsoft Entra ID.
+- Atualizei o GLPI em Docker ajustando dependências PHP e Dockerfile; implantei VPN IPsec entre pfSense e Hillstone e colaborei no diagnóstico de integração pfSense/Palo Alto pelo lado pfSense.
 
-Busco oportunidades em Infraestrutura, DevOps e Cloud Engineering.
+Busco oportunidades em Infraestrutura, Cloud, DevOps e Automação.
 
 ## Tecnologias e ferramentas
 
 **Cloud e infraestrutura**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Azure](https://img.shields.io/badge/Azure-0078D4) ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-3050AE) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-007A33?logo=nginx&logoColor=white) ![pfSense](https://img.shields.io/badge/pfSense-212121?logo=pfsense&logoColor=white)
+
+*Azure (VNet, Compute e Storage): conhecimentos adquiridos em estudos e laboratórios; em atuação profissional, experiência com Microsoft Entra ID e Microsoft 365.*
 
 **Observabilidade**
 
@@ -37,15 +41,15 @@ Busco oportunidades em Infraestrutura, DevOps e Cloud Engineering.
 
 ## Projetos em destaque
 
-- [**Backup System V3**](https://github.com/rpsouza441/backup-system) — Automatiza backups em Linux com Bash e systemd. Cria snapshots com rsync, registra checksums SHA-256, verifica o envio remoto via rclone e documenta a restauração.
-- [**Observability Stack Docker**](https://github.com/rpsouza441/observability-stack-docker) — Template público reutilizável em Docker Compose para coletar métricas de servidores, contêineres e dispositivos de rede com Prometheus e exporters, visualizar dados no Grafana e encaminhar alertas com Alertmanager.
-- [**OCS Installer**](https://github.com/rpsouza441/ocs-installer) — Automatiza a instalação e a atualização do agente OCS Inventory no Windows. O script PowerShell verifica a assinatura do instalador, oferece simulação e evita reinstalações quando o agente já está configurado.
+- [**Backup System V3**](https://github.com/rpsouza441/backup-system) — Automação de backups de dados persistentes Docker em Linux com Bash e systemd. Cria snapshots com rsync, gera arquivos comprimidos verificados com SHA-256, envia cópias via rclone e emite relatórios por e-mail.
+- [**Observability Stack Docker**](https://github.com/rpsouza441/observability-stack-docker) — Template público reutilizável em Docker Compose derivado de experiência profissional, desacoplado de configurações de clientes, com Prometheus, exporters, Grafana e Alertmanager.
+- [**OCS Installer**](https://github.com/rpsouza441/ocs-installer) — Artefato técnico em PowerShell desenvolvido em contexto profissional para instalar, atualizar e verificar o agente OCS Inventory no Windows, validando o instalador e preservando a configuração existente.
+- [**Restic Windows Backup**](https://github.com/rpsouza441/restic-windows-backup) — Scripts PowerShell para automação de backups com Restic em Windows Server, com agendamento via Task Scheduler, política de retenção, verificação semanal e logs.
 
 ### Desenvolvimento independente
 
-- [**Vitae Dynamic Folio**](https://github.com/rpsouza441/vitae-dynamic-folio) — Currículo bilíngue em React e TypeScript servido por Nginx em Docker. O conteúdo é carregado de arquivos JSON e pode ser atualizado sem recompilar a aplicação.
-- [**B3 Monitor**](https://github.com/rpsouza441/b3-monitor) — Monitor de ativos da B3 em Java, Spring Boot e PostgreSQL. Controla a cota da API de cotações e usa uma fila persistente para o envio de alertas.
-- [**TechReport**](https://github.com/rpsouza441/TechReport) — Aplicativo Flutter em desenvolvimento para registrar atendimentos técnicos, capturar assinaturas e compartilhar relatórios em PDF. Usa armazenamento local. No modo empresa, uma fila sincroniza os dados com uma instância Supabase administrada pela organização.
+- [**Vitae Dynamic Folio**](https://github.com/rpsouza441/vitae-dynamic-folio) — Currículo SPA bilíngue em React e TypeScript servido por Nginx em Docker. Carrega conteúdo de arquivos JSON em runtime, permitindo atualizações sem rebuild.
+- [**TechReport**](https://github.com/rpsouza441/TechReport) — Aplicativo Flutter em desenvolvimento (local-first com SQLite) para registrar atendimentos técnicos, capturar assinaturas e gerar relatórios em PDF, com sincronização opcional via Supabase no modo empresa.
 
 ## Certificações oficiais
 
@@ -78,20 +82,24 @@ Curitiba, Paraná, Brazil
 
 ### Professional experience
 
-I have over 14 years of experience in IT infrastructure and operations. I work with Linux and Windows Server environments, AWS and Azure services, networking, security, backup, and recovery. I use Docker to modernize legacy applications and Python, Bash, PowerShell, and n8n to automate operational tasks and integrate APIs.
+I have over 14 years of experience in IT and infrastructure, working with Linux and Windows Server environments, networking, Microsoft 365, Microsoft Entra ID, AWS workloads, observability, backup, and operational automation with Docker, Bash, PowerShell, Python, and n8n.
 
-- I automated GLPI ticket creation with n8n and Microsoft Graph, cutting the time to start handling a request from about 24 hours to about 30 minutes.
-- I led the monitoring migration from Zabbix to Prometheus. I kept metric collection on premises, centralized the metrics on AWS EC2, and routed alerts to Microsoft Teams and email.
-- I updated the GLPI Dockerfile to meet the new version’s requirements and carry out a controlled upgrade.
-- I worked with the team responsible for the Palo Alto firewall to connect two sites over IPsec, handling the pfSense configuration.
+- Evolved multi-client observability from Zabbix to Prometheus, keeping exporters on premises, centralizing metrics on AWS EC2, and routing Alertmanager alerts to Microsoft Teams and email via n8n.
+- Recovered and containerized a Django application, replaced managed Neon with PostgreSQL in Docker, participated in the AWS migration, and implemented contracted functional enhancements.
+- Automated GLPI ticket creation with n8n and Microsoft Graph, reducing the time to start handling requests from about 24 hours to around 30 minutes.
+- Migrated OCS Inventory to the cloud and built a PowerShell script to automate agent installation and configuration with tags.
+- Prepared cloud-only administrative accounts, ran the final delta sync, and disabled the Entra Connect scheduler to initiate the identity transition to Microsoft Entra ID.
+- Upgraded GLPI in Docker by updating PHP dependencies and the Dockerfile; deployed an IPsec VPN between pfSense and Hillstone and contributed to pfSense/Palo Alto integration troubleshooting on the pfSense side.
 
-I’m looking for opportunities in Infrastructure, DevOps, and Cloud Engineering.
+I am looking for opportunities in Infrastructure, Cloud, DevOps, and Automation.
 
 ### Technologies and tools
 
 **Cloud and infrastructure**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Azure](https://img.shields.io/badge/Azure-0078D4) ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-3050AE) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-007A33?logo=nginx&logoColor=white) ![pfSense](https://img.shields.io/badge/pfSense-212121?logo=pfsense&logoColor=white)
+
+*Azure (VNet, Compute, and Storage): knowledge acquired through studies and labs; professional experience with Microsoft Entra ID and Microsoft 365.*
 
 **Observability**
 
@@ -107,15 +115,15 @@ I’m looking for opportunities in Infrastructure, DevOps, and Cloud Engineering
 
 ### Featured projects
 
-- [**Backup System V3**](https://github.com/rpsouza441/backup-system) — Automates Linux backups with Bash and systemd. It creates rsync snapshots, records SHA-256 checksums, verifies remote uploads via rclone, and documents the restore process.
-- [**Observability Stack Docker**](https://github.com/rpsouza441/observability-stack-docker) — Reusable public Docker Compose template that collects server, container, and network device metrics with Prometheus and exporters, visualizes data in Grafana, and routes alerts through Alertmanager.
-- [**OCS Installer**](https://github.com/rpsouza441/ocs-installer) — Automates OCS Inventory agent installation and upgrades on Windows. The PowerShell script checks the installer’s signature, supports dry runs, and skips reinstalls when the agent is already configured.
+- [**Backup System V3**](https://github.com/rpsouza441/backup-system) — Automates Linux Docker persistent data backups with Bash and systemd. Creates rsync snapshots, generates SHA-256-verified compressed archives, uploads copies via rclone, and sends email reports.
+- [**Observability Stack Docker**](https://github.com/rpsouza441/observability-stack-docker) — Reusable public Docker Compose template derived from professional experience, decoupled from client configurations, with Prometheus, exporters, Grafana, and Alertmanager.
+- [**OCS Installer**](https://github.com/rpsouza441/ocs-installer) — PowerShell technical artifact developed in a professional context to install, upgrade, and verify the OCS Inventory agent on Windows, validating the installer and preserving existing configuration.
+- [**Restic Windows Backup**](https://github.com/rpsouza441/restic-windows-backup) — PowerShell scripts to automate Restic backups on Windows Server, featuring Task Scheduler automation, retention policies, weekly verification, and logging.
 
 #### Independent development
 
-- [**Vitae Dynamic Folio**](https://github.com/rpsouza441/vitae-dynamic-folio) — Bilingual React and TypeScript résumé served by Nginx in Docker. It loads content from JSON files, so updates can be made without rebuilding the application.
-- [**B3 Monitor**](https://github.com/rpsouza441/b3-monitor) — B3 market monitor built with Java, Spring Boot, and PostgreSQL. It tracks the market data API quota and uses a persistent queue to dispatch alerts.
-- [**TechReport**](https://github.com/rpsouza441/TechReport) — Flutter app in development for logging service visits, capturing signatures, and sharing PDF reports. It stores data locally. In company mode, a queue syncs data with a Supabase instance managed by the organization.
+- [**Vitae Dynamic Folio**](https://github.com/rpsouza441/vitae-dynamic-folio) — Bilingual React and TypeScript SPA résumé served by Nginx in Docker. Loads content from JSON files at runtime so updates require no rebuild.
+- [**TechReport**](https://github.com/rpsouza441/TechReport) — Flutter app in development (local-first with SQLite) for logging technical service visits, capturing signatures, and generating PDF reports, with optional Supabase sync in company mode.
 
 ### Official certifications
 
